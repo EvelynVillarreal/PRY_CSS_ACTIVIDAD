@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-image: url(../public/CSS/fondo.jpg); background-repeat: no-repeat;background-size: cover">
+     <header>
+        <h1 style="text-align: center; backdrop-filter: invert(80%);">css en linea</h1>
+    </header>
+    <main>
+        <form action="server.html" method="get">
+                    <label for="nombres" style="color: white;">Ingrese sus nombres completos</label>
+            <input type="text" 
+            name="nombres" 
+            id="nombres" 
+            placeholder="Ingrese sus nombres completos"
+            autofocus
+            required
+            value="Evelyn"
+            style="field-sizing: content;"
+            >
+            <br><br>
+            <textarea style="text-decoration: dashed underline darkblue; background-color: lightblue;border-radius: 15px;" name="comentarios" id="comentarios" rows="5" cols="50" required>Escribe un comentario</textarea>
+            <br><br>
+            <label for="productos" style="color: white;">Seleccione los productos que desea comprar</label>
+            <select style="background-image: linear-gradient(lightblue,pink); " name="productos[]" id="productos" multiple size="5" required>
+                <option value="" disabled></option>
+                <option value="primer">primer</option>
+                <option value="base">base</option>
+                <option value="rubor">rubor</option>
+                <option value="sombras">sombras</option>
+                <option value="fix_spray">fix spray</option>
+            </select>
+            <br><br>
+            <lable style="color: white;">seleccione dias de clases de pro web</lable>
+                <lable for="lunes" style="color: white;">lunes</lable>
+                <input type="checkbox" name="dia[]" id="lunes" checked style="accent-color: darkviolet;">
+                <lable for="martes" style="color: white;">martes</lable>
+                <input type="checkbox" name="dia[]" id="martes" disabled style="accent-color: darkviolet;">
+                <lable for="miercoles" style="color: white;">miercoles</lable>
+                <input type="checkbox" name="dia[]" id="miercoles" checked style="accent-color: darkviolet;">
+                <lable for="jueves" style="color: white;">jueves</lable>
+                <input type="checkbox" name="dia[]" id="jueves" disabled style="accent-color: darkviolet;">
+                <lable for="viernes" style="color: white;">viernes</lable>
+                <input type="checkbox" name="dia[]" id="viernes" checked style="accent-color: darkviolet;">
+            <br><br>
+            <lable style="color: white;">Seleccione su genero</lable>
+            <label for="hombre" style="color: white;">Hombre</label>
+            <input type="radio" name="genero" id="hombre" value="hombre" style="cursor: help;">
+            <label for="mujer" style="color: white;">Mujer</label>
+            <input type="radio" name="genero" id="mujer"value="mujer" checked style="cursor: crosshair;">
+            <label for="otro" style="color: white;">Otro</label>
+            <input type="radio" name="genero" id="otro"value="otro" style="cursor: move;">
+            <br><br>
+            <input style="border: 7px dotted rgb(196, 0, 235); border-radius: 10px; background: none; color: rgb(183, 183, 245);" type="submit"
+            id="enviar" name="enviar" value="Enviar formulario">
+            <input style="border: 7px dotted rgb(196, 0, 235); border-radius: 10px; background: none; color: rgb(183, 183, 245);" type="reset"
+            id="limpiar" name="limpiar" value="Limpiar formulario">
+        </form>
+    
+    </main>
+    <footer>
+        <p>Evelyn Villarreal</p>
+    </footer>
+</body>
+</html>
